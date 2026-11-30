@@ -10,7 +10,6 @@
   "views": "Views",
   "requestElement": {
     "request": "Request",
-    "expireRequest": "The request will expire in {Xday}",
     "uploadVideo": "The video will be uploaded at {Xdate}",
     "uploaded": "Uploaded",
     "expired": "Expired",

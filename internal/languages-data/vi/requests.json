@@ -10,7 +10,6 @@
   "views": "Lượt xem",
   "requestElement": {
     "request": "Yêu cầu",
-    "expireRequest": "Yêu cầu sẽ hết hạn sau {Xday} nữa",
     "uploadVideo": "Video sẽ được đăng tải vào lúc {Xdate}",
     "uploaded": "Đã tải lên",
     "expired": "Đã hết hạn",

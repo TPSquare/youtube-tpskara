@@ -111,13 +111,13 @@ export default async function createRequestElement(request, language, searchData
     } else {
       const remainingElement = document.createElement("div");
       remainingElement.className = "remaining";
+      remainingElement.title = config.recordDate;
       floatElement.appendChild(remainingElement);
 
       const keyInUsed =
         Object.keys(remainingData).find((key) => remainingData[key] > 0) || "seconds";
       if (remainingData.days && remainingData.hours >= 12) ++remainingData.days;
       remainingElement.textContent = `${remainingData[keyInUsed]} ${language.requestElement.time[keyInUsed]}`;
-      remainingElement.title = `${language.requestElement.expireRequest.replace("{Xday}", remainingElement.textContent)}!`;
     }
   }
 
