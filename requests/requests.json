@@ -1,7 +1,5 @@
 [
-  { "youtubeID": "0aL4lmQ2v88", "request": "Tone nữ", "uploadDate": "06:00 2 tháng 12, 2026" },
-  { "youtubeID": "U4WiyG0yOZk", "priority": "3,000 VND", "note": "Bank", "uploadDate": "10:00 2 tháng 12, 2026" },
-  { "youtubeID": "59IKR_YVeps", "priority": "2,000 VND", "note": "Bank", "request": "Có rap bè Kimmese" },
+  { "youtubeID": "59IKR_YVeps", "priority": "2,000 VND", "note": "Bank", "request": "Có rap bè Kimmese", "uploadDate": "06:00 3 tháng 12, 2026" },
   { "youtubeID": "U1usrHw-GvI", "recordDate": "19:20 29/11/2026", "note": "@NguyenAn057" },
   { "youtubeID": "ZUx-1C9d9Ts", "priority": "2,000 VND", "note": "Bank" },
   { "youtubeID": "82EpsdwRAII" },
@@ -28,5 +26,6 @@
   { "youtubeID": "Sg80vt9CuNs", "recordDate": "00:05 02/12/2026" },
   { "youtubeID": "v5W9KBurlMY", "recordDate": "00:06 02/12/2026" },
   { "youtubeID": "NTInq_UuaEQ", "recordDate": "02:12 02/12/2026" },
-  { "youtubeID": "M-O070P2v6g", "note": "Có beat có đệm trên Youtube" }
+  { "youtubeID": "M-O070P2v6g", "note": "Có beat có đệm trên Youtube" },
+  { "youtubeID": "dmcB5nWWQTs", "recordDate": "23:10 02/12/2026" }
 ]
