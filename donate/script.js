@@ -3,17 +3,17 @@ import dateStringToObject from "../internal/utilities/date-string-to-object.js";
 const configAPI = `./config.json?t=${Date.now()}`;
 const config = await fetch(configAPI).then((res) => res.json());
 
-if (config.lockDate) {
-  const unlockDate = dateStringToObject(config.lockDate);
-  if (unlockDate.getTime() < Date.now()) config.lockDate = null;
+if (config.unlockDate) {
+  const unlockDate = dateStringToObject(config.unlockDate);
+  if (unlockDate.getTime() < Date.now()) config.unlockDate = null;
 }
 
 import getLanguages, { getLastModifiedLanguages } from "../internal/utilities/get-languages.js";
 const languages = await getLanguages();
 document.getElementById("title").textContent = languages.noticesTitle + ":";
 document.body.querySelector("#nav .request-list").textContent = languages.listOfRequests;
-document.getElementById("notices").innerHTML = config.lockDate
-  ? `<div>${languages.lock.replace("{X}", config.lockDate)}</div>`
+document.getElementById("notices").innerHTML = config.unlockDate
+  ? `<div>${languages.lock.replace("{X}", config.unlockDate)}</div>`
   : languages.notices.map((e) => `<div>${formatNotice(e)}</div>`).join("");
 function formatNotice(notice) {
   while (notice.includes("*")) {
@@ -25,10 +25,10 @@ function formatNotice(notice) {
 
 const currentNoticesVersion = localStorage.getItem("notices-version");
 const languagesVersion = await getLastModifiedLanguages();
-if (currentNoticesVersion === languagesVersion && !config.lockDate)
+if (currentNoticesVersion === languagesVersion && !config.unlockDate)
   document.body.classList.remove("show-notices");
 
-if (config.lockDate) {
+if (config.unlockDate) {
   const main = document.body.querySelector("main");
   main.removeChild(document.getElementById("title"));
   main.removeChild(document.getElementById("bottom-bar"));
