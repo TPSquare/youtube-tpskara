@@ -1,6 +1,5 @@
 [
-  { "youtubeID": "U1usrHw-GvI", "uploadDate": "14:00 3 tháng 12, 2026" },
-  { "youtubeID": "ZUx-1C9d9Ts", "priority": "2,000 VND", "note": "Bank" },
+  { "youtubeID": "ZUx-1C9d9Ts", "priority": "2,000 VND", "uploadDate": "06:00 4 tháng 12, 2026" },
   { "youtubeID": "82EpsdwRAII" },
   { "youtubeID": "umMQf9spwMw" },
   { "youtubeID": "kmHhPpf_pZA", "request": "Remake" },
@@ -25,5 +24,6 @@
   { "youtubeID": "v5W9KBurlMY", "recordDate": "00:06 02/12/2026" },
   { "youtubeID": "NTInq_UuaEQ", "recordDate": "02:12 02/12/2026" },
   { "youtubeID": "M-O070P2v6g", "note": "Có beat có đệm trên Youtube" },
-  { "youtubeID": "dmcB5nWWQTs", "recordDate": "23:10 02/12/2026" }
+  { "youtubeID": "dmcB5nWWQTs", "recordDate": "23:10 02/12/2026" },
+  { "youtubeID": "hdG28jrzjmU", "recordDate": "17:37 03/12/2026", "request": "Có giọng nữ & không có" }
 ]
