@@ -3,10 +3,12 @@ import dateStringToObject from "../internal/utilities/date-string-to-object.js";
 const configAPI = `./config.json?t=${Date.now()}`;
 const config = await fetch(configAPI).then((res) => res.json());
 
-if (config.unlockDate) {
-  const unlockDate = dateStringToObject(config.unlockDate);
-  if (unlockDate.getTime() < Date.now()) config.unlockDate = null;
-}
+const lockDate = dateStringToObject(config.lockDate);
+const unlockDate = dateStringToObject(config.unlockDate);
+const now = new Date();
+now.setHours(0, 0, 0, 0);
+if (now.getTime() < lockDate.getTime() || now.getTime() >= unlockDate.getTime())
+  config.unlockDate = null;
 
 import getLanguages, { getLastModifiedLanguages } from "../internal/utilities/get-languages.js";
 const languages = await getLanguages();
