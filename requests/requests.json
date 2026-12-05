@@ -1,5 +1,5 @@
 [
-  { "youtubeID": "wm_T5nUXINU", "priority": "20,000 VND" },
+  { "youtubeID": "wm_T5nUXINU", "priority": "20,000 VND", "uploadDate": "06:00 6 tháng 12, 2026" },
   { "youtubeID": "82EpsdwRAII" },
   { "youtubeID": "umMQf9spwMw" },
   { "youtubeID": "v5W9KBurlMY", "priority": "2,000 VND", "note": "Bank / 04/12/2026 02:52" },
@@ -25,5 +25,9 @@
   { "youtubeID": "NTInq_UuaEQ", "recordDate": "02:12 02/12/2026" },
   { "youtubeID": "M-O070P2v6g", "note": "Có beat có đệm trên Youtube" },
   { "youtubeID": "dmcB5nWWQTs", "recordDate": "23:10 02/12/2026" },
-  { "youtubeID": "hdG28jrzjmU", "recordDate": "17:37 03/12/2026", "request": "Có giọng nữ & không có" }
+  { "youtubeID": "hdG28jrzjmU", "recordDate": "17:37 03/12/2026", "request": "Có giọng nữ & không có" },
+  { "youtubeID": "kMbCYuWyxCM", "recordDate": "22:18 05/12/2026" },
+  { "youtubeID": "Ysfw7gAMvo8", "recordDate": "22:18 06/12/2026" },
+  { "youtubeID": "K1ENCCVsZFo", "recordDate": "02:18 07/12/2026" },
+  { "youtubeID": "V2k2vFp0Xe4", "recordDate": "03:18 07/12/2026" }
 ]
