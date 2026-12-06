@@ -1,6 +1,11 @@
 {
   "noticesTitle": "Lưu ý khi donate",
-  "lock": "Tính năng donate trên kênh TPSKara hiện đang tạm thời bị khóa cho đến hết ngày {X}.",
+  "dateLock": "Tính năng donate trên kênh TPSKara hiện đang tạm thời bị khóa cho đến hết ngày {X}.",
+  "longTermLock": "Tính năng donate trên kênh TPSKara hiện đang tạm thời bị khóa.",
+  "reasonLock": [
+    "Do thời gian làm video đang bị hạn chế, chúng mình không muốn để mọi người phải chờ đợi lâu sau khi ủng hộ. Mong mọi người thông cảm cho chúng mình nhé!",
+    "Cảm ơn mọi người rất nhiều vì đã luôn quan tâm và ủng hộ kênh!"
+  ],
   "notices": [
     "Từ 14/11/2026: Donate từ *20.000 VND* trở lên (ngân hàng, MoMo) và từ *2 USD* trở lên (PayPal) sẽ được ưu tiên lên đầu danh sách. Donate dưới các mốc này sẽ được xếp xen kẽ sớm nhất từ vị trí thứ 3.",
     "Vui lòng luôn truy cập trang này trước khi donate để cập nhật các thông báo mới nhất."

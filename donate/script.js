@@ -1,22 +1,30 @@
 import dateStringToObject from "../internal/utilities/date-string-to-object.js";
+import getLanguages, { getLastModifiedLanguages } from "../internal/utilities/get-languages.js";
+const languages = await getLanguages();
 
 const configAPI = `./config.json?t=${Date.now()}`;
 const config = await fetch(configAPI).then((res) => res.json());
 
-const lockDate = dateStringToObject(config.lockDate);
-const unlockDate = dateStringToObject(config.unlockDate);
-const now = new Date();
-now.setHours(0, 0, 0, 0);
-if (now.getTime() < lockDate.getTime() || now.getTime() >= unlockDate.getTime())
-  config.unlockDate = null;
+const [lock, lockNoti] = (() => {
+  if (config.longTermLock) return [true, languages.longTermLock];
+  const lockDate = dateStringToObject(config.lockDate);
+  const unlockDate = dateStringToObject(config.unlockDate);
+  const now = new Date();
+  now.setHours(0, 0, 0, 0);
+  if (now.getTime() < lockDate.getTime() || now.getTime() >= unlockDate.getTime())
+    return [false, null];
+  return [true, languages.dateLock.replace("{X}", config.unlockDate)];
+})();
 
-import getLanguages, { getLastModifiedLanguages } from "../internal/utilities/get-languages.js";
-const languages = await getLanguages();
 document.getElementById("title").textContent = languages.noticesTitle + ":";
 document.body.querySelector("#nav .request-list").textContent = languages.listOfRequests;
-document.getElementById("notices").innerHTML = config.unlockDate
-  ? `<div>${languages.lock.replace("{X}", config.unlockDate)}</div>`
-  : languages.notices.map((e) => `<div>${formatNotice(e)}</div>`).join("");
+
+const noticesText = (() => {
+  if (!lock) return languages.notices.map((e) => `<div>${formatNotice(e)}</div>`).join("");
+  return [`<div>${lockNoti}</div>`, ...languages.reasonLock.map((e) => `<div>${e}</div>`)].join("");
+})();
+document.getElementById("notices").innerHTML = noticesText;
+
 function formatNotice(notice) {
   while (notice.includes("*")) {
     notice = notice.replace("*", "<strong>");
@@ -27,13 +35,13 @@ function formatNotice(notice) {
 
 const currentNoticesVersion = localStorage.getItem("notices-version");
 const languagesVersion = await getLastModifiedLanguages();
-if (currentNoticesVersion === languagesVersion && !config.unlockDate)
+if (currentNoticesVersion === languagesVersion && !lock)
   document.body.classList.remove("show-notices");
 
-if (config.unlockDate) {
+if (lock) {
   const main = document.body.querySelector("main");
   main.removeChild(document.getElementById("title"));
-  main.removeChild(document.getElementById("bottom-bar"));
+  document.getElementById("ok-btn").onclick = () => (window.location.href = "../requests");
 } else
   document.getElementById("ok-btn").onclick = () => {
     document.body.classList.remove("show-notices");
