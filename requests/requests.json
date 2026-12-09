@@ -1,8 +1,7 @@
 [
-  { "youtubeID": "82EpsdwRAII" },
+  { "youtubeID": "82EpsdwRAII", "uploadDate": "06:00 10 tháng 12, 2026" },
   { "youtubeID": "umMQf9spwMw" },
   { "youtubeID": "K1ENCCVsZFo", "priority": "10,000 VND" },
-  { "youtubeID": "ZzhN7Cl4Rww", "recordDate": "00:44 08/11/2026", "note": "@thjnkz.nguynn", "request": "Có giọng nữ" },
   { "youtubeID": "GSBxXNaR2b8", "priority": "5,000 VND", "request": "Có giọng nữ", "note": "Momo / 23:40 05/12/2026" },
   { "youtubeID": "jsLgNDmyEh0", "note": "@ĐứcMinh-n6h", "request": "Có chorus" },
   { "youtubeID": "v5W9KBurlMY", "priority": "2,000 VND", "note": "Bank / 04/12/2026 02:52" },
@@ -26,5 +25,6 @@
   { "youtubeID": "vcqVeWxkY04", "recordDate": "21:27 06/12/2026" },
   { "youtubeID": "WaumtF0fzQw", "request": "Không hook" },
   { "youtubeID": "W2waRFUkM4I", "recordDate": "00:29 07/12/2026" },
-  { "youtubeID": "MAxdSC64BP0", "recordDate": "13:30 07/12/2026" }
+  { "youtubeID": "MAxdSC64BP0", "recordDate": "13:30 07/12/2026" },
+  { "youtubeID": "1XBr5BCKoTE", "recordDate": "22:35 09/12/2026" }
 ]
