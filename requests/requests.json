@@ -1,6 +1,5 @@
 [
-  { "youtubeID": "82EpsdwRAII", "uploadDate": "06:00 10 tháng 12, 2026" },
-  { "youtubeID": "umMQf9spwMw" },
+  { "youtubeID": "umMQf9spwMw", "uploadDate": "06:00 12 tháng 12, 2026" },
   { "youtubeID": "K1ENCCVsZFo", "priority": "10,000 VND" },
   { "youtubeID": "GSBxXNaR2b8", "priority": "5,000 VND", "request": "Có giọng nữ", "note": "Momo / 23:40 05/12/2026" },
   { "youtubeID": "jsLgNDmyEh0", "note": "@ĐứcMinh-n6h", "request": "Có chorus" },
@@ -27,5 +26,8 @@
   { "youtubeID": "W2waRFUkM4I", "recordDate": "00:29 07/12/2026" },
   { "youtubeID": "MAxdSC64BP0", "recordDate": "13:30 07/12/2026" },
   { "youtubeID": "yM5ANzXmFMk", "recordDate": "22:35 09/12/2026" },
-  { "youtubeID": "1XBr5BCKoTE", "recordDate": "17:38 10/12/2026" }
+  { "youtubeID": "1XBr5BCKoTE", "recordDate": "17:38 10/12/2026" },
+  { "youtubeID": "-Ld2Rt-Sf_A", "recordDate": "16:18 11/12/2026" },
+  { "youtubeID": "4jjOH2FR6-E", "recordDate": "22:20 11/12/2026" },
+  { "youtubeID": "_Tc_IApvF7I", "request": "Tone nữ" }
 ]
