@@ -6,13 +6,18 @@ const configAPI = `./config.json?t=${Date.now()}`;
 const config = await fetch(configAPI).then((res) => res.json());
 
 const [lock, lockNoti] = (() => {
-  if (config.longTermLock) return [true, languages.longTermLock];
-  const lockDate = dateStringToObject(config.lockDate);
-  const unlockDate = dateStringToObject(config.unlockDate);
+  if (!config.lockDate) return [false, null];
   const now = new Date();
   now.setHours(0, 0, 0, 0);
-  if (now.getTime() < lockDate.getTime() || now.getTime() >= unlockDate.getTime())
-    return [false, null];
+
+  if (config.unlockDate) {
+    const unlockDate = dateStringToObject(config.unlockDate);
+    if (now.getTime() >= unlockDate.getTime()) return [false, null];
+  }
+
+  const lockDate = dateStringToObject(config.lockDate);
+  if (now.getTime() < lockDate.getTime()) return [false, null];
+  if (!config.unlockDate) return [true, languages.longTermLock];
   return [true, languages.dateLock.replace("{X}", config.unlockDate)];
 })();
 
