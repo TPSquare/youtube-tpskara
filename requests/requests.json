@@ -1,5 +1,5 @@
 [
-  { "youtubeID": "t2zXeq49IWw", "priority": "15,000 VND", "note": "12/12/2026 17:07", "request": "Có hook" },
+  { "youtubeID": "t2zXeq49IWw", "priority": "15,000 VND", "note": "12/12/2026 17:07", "request": "Có hook", "uploadDate": "06:00 15 tháng 12, 2026" },
   { "youtubeID": "GSBxXNaR2b8", "priority": "5,000 VND", "request": "Có giọng nữ", "note": "Momo / 23:40 05/12/2026" },
   { "youtubeID": "jsLgNDmyEh0", "note": "@ĐứcMinh-n6h", "request": "Có chorus" },
   { "youtubeID": "v5W9KBurlMY", "priority": "2,000 VND", "note": "Bank / 04/12/2026 02:52" },
@@ -28,5 +28,6 @@
   { "youtubeID": "_Tc_IApvF7I", "request": "Tone nữ" },
   { "youtubeID": "Tl0Q0aiEqes", "recordDate": "20:59 12/12/2026" },
   { "youtubeID": "7H9UIod7QJo", "recordDate": "21:55 13/12/2026" },
-  { "youtubeID": "fD_pVFCA6-0", "recordDate": "13:56 14/12/2026" }
+  { "youtubeID": "fD_pVFCA6-0", "recordDate": "13:56 14/12/2026" },
+  { "youtubeID": "34rWy8XHvoM", "request": "Có bè \"huh, yeah, uh,...\"" }
 ]
