@@ -176,8 +176,8 @@ export default async function createRequestElement(request, language, searchData
 
     for (const previewID of config.previewIDs) {
       const itemElement = document.createElement("a");
-      getTitleFromVideoPage(previewID).then((title) => (itemElement.textContent = title));
-      itemElement.href = `../videos/${previewID}.html`;
+      itemElement.textContent = `${previewID}.mp4`;
+      itemElement.href = `../previews/${itemElement.textContent}`;
       previewsElement.appendChild(itemElement);
     }
   }

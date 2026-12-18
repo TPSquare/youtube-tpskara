@@ -1,9 +1,8 @@
 [
-  { "youtubeID": "wKp6IMoVwSI", "note": "Bank / 15/12/2026 08:40", "priority": "25,000 VND", "request": "Có giọng hỗ trợ", "refund": true },
+  { "youtubeID": "wKp6IMoVwSI", "note": "Bank / 15/12/2026 08:40", "priority": "25,000 VND", "request": "Có giọng hỗ trợ", "refund": true, "waitingUpload": true, "previewID": "144-wren-evans" },
   { "youtubeID": "GSBxXNaR2b8", "request": "Có giọng nữ" },
   { "youtubeID": "jsLgNDmyEh0", "note": "@ĐứcMinh-n6h", "request": "Có chorus" },
   { "youtubeID": "v5W9KBurlMY", "priority": "2,000 VND", "note": "Bank / 04/12/2026 02:52", "refund": true },
-  { "youtubeID": "uPaQjrlREdI", "recordDate": "23:14 17/11/2026", "note": "@HungLe-f6l" },
   { "youtubeID": "FruVMdLNcjA", "recordDate": "14:01 20/11/2026" },
   { "youtubeID": "GxGG8C8clFk", "request": "Tone nữ" },
   { "youtubeID": "eatTadgzThM" },
@@ -14,7 +13,7 @@
   { "youtubeID": "hdG28jrzjmU", "recordDate": "17:37 03/12/2026", "request": "Có giọng nữ & không có" },
   { "youtubeID": "kMbCYuWyxCM", "recordDate": "22:18 05/12/2026" },
   { "youtubeID": "Ysfw7gAMvo8", "recordDate": "22:18 06/12/2026" },
-  { "youtubeID": "V2k2vFp0Xe4", "recordDate": "03:18 07/12/2026" },
+  { "youtubeID": "V2k2vFp0Xe4", "recordDate": "06:54 19/12/2026" },
   { "youtubeID": "M-O070P2v6g", "note": "Có beat có đệm trên Youtube" },
   { "youtubeID": "vcqVeWxkY04", "recordDate": "02:00 13/12/2026" },
   { "youtubeID": "WaumtF0fzQw", "request": "Không hook" },
@@ -30,5 +29,6 @@
   { "youtubeID": "fD_pVFCA6-0", "recordDate": "13:56 14/12/2026" },
   { "youtubeID": "K01LvulhFRg", "recordDate": "22:28 15/12/2026", "request": "Có hook sample" },
   { "youtubeID": "DJN4SovWq7Q", "recordDate": "02:28 16/12/2026" },
-  { "youtubeID": "gs4iLWgjaZ0", "recordDate": "22:05 17/12/2026" }
+  { "youtubeID": "gs4iLWgjaZ0", "recordDate": "22:05 17/12/2026" },
+  { "youtubeID": "nE4yR0ZedGM", "recordDate": "01:54 19/12/2026" }
 ]
