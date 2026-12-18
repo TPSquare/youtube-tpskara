@@ -482,6 +482,12 @@ main .margin {
   main {
     font-size: 15px;
   }
+
+  #requests-list .float {
+    position: relative;
+    padding-left: 0.85em;
+    margin-bottom: 0.5em;
+  }
 }
 
 @media (max-width: 576px) {

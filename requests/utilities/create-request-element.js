@@ -2,7 +2,6 @@ import getVideoData from "../../internal/utilities/get-yt-video-data.js";
 import calculateTheRemainingTime from "./calculate-the-remaining-time.js";
 import dateStringToObject from "../../internal/utilities/date-string-to-object.js";
 import standardizeYoutubeDate from "./standardize-youtube-date.js";
-import getTitleFromVideoPage from "./get-title-from-video-page.js";
 
 const EXPIRATION = 30;
 
@@ -34,7 +33,6 @@ export default async function createRequestElement(request, language, searchData
     config.thumbnailUrl = videoData.thumbnailUrl;
     config.link = `https://youtu.be/${request.youtubeID}`;
   }
-  let isUploaded = false;
 
   searchData.push({ title: config.title, id: config.id, thumbnailUrl: config.thumbnailUrl });
 
@@ -75,6 +73,24 @@ export default async function createRequestElement(request, language, searchData
     requestTextElement.classList = "request-text";
     requestTextElement.textContent = `${language.requestElement.request}: ${config.request}`;
     rightBottomElement.appendChild(requestTextElement);
+  }
+
+  if (config.previewIDs) {
+    const previewsElement = document.createElement("div");
+    previewsElement.className = "previews";
+    requestElement.appendChild(previewsElement);
+
+    const titleElement = document.createElement("div");
+    titleElement.className = "title";
+    titleElement.textContent = language.requestElement.preview + ":";
+    previewsElement.appendChild(titleElement);
+
+    for (const previewID of config.previewIDs) {
+      const itemElement = document.createElement("a");
+      itemElement.textContent = `${previewID}.mp4`;
+      itemElement.href = `../previews/${itemElement.textContent}`;
+      previewsElement.appendChild(itemElement);
+    }
   }
 
   const floatElement = document.createElement("div");
@@ -135,8 +151,6 @@ export default async function createRequestElement(request, language, searchData
     const now = new Date();
     if (now > uploadDate) {
       addNoOrder();
-      isUploaded = true;
-
       doneElement.textContent = language.requestElement.uploaded;
       doneElement.removeAttribute("title");
       if (config.uploadedID) {
@@ -162,23 +176,5 @@ export default async function createRequestElement(request, language, searchData
     refundElement.textContent = language.requestElement.refund;
     refundElement.onclick = () => (window.location.href = "https://forms.gle/JPZEcNhy6yT3a6RV8");
     floatElement.appendChild(refundElement);
-  }
-
-  if (config.previewIDs && !isUploaded) {
-    const previewsElement = document.createElement("div");
-    previewsElement.className = "previews";
-    requestElement.appendChild(previewsElement);
-
-    const titleElement = document.createElement("div");
-    titleElement.className = "title";
-    titleElement.textContent = language.requestElement.preview + ":";
-    previewsElement.appendChild(titleElement);
-
-    for (const previewID of config.previewIDs) {
-      const itemElement = document.createElement("a");
-      itemElement.textContent = `${previewID}.mp4`;
-      itemElement.href = `../previews/${itemElement.textContent}`;
-      previewsElement.appendChild(itemElement);
-    }
   }
 }
